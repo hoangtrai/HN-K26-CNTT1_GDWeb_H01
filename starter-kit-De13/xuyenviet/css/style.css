@@ -258,3 +258,77 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 2. Khối thẻ: mặc định dưới 768px là 1 thẻ / hàng */
+.card,
+.cards .card,
+.card-item {
+  width: 100%;
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+/* 3. Header: dưới 768px xếp dọc, kéo hết chiều ngang; đặt lại align-items */
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.header-inner > * {
+  width: 100%;
+}
+
+/* 4. Chân trang: dưới 1024px các cột xếp dọc */
+.footer-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.footer-col {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}
+
+/* Chống tràn ngang ở dải 320px - 1400px */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* Breakpoint 768px: thẻ 2 cột + header quay lại 1 hàng như Mục 4.6 */
+@media (min-width: 768px) {
+  .card,
+  .cards .card,
+  .card-item {
+    flex: 0 0 48%;
+    width: 48%;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .header-inner > * {
+    width: auto;
+  }
+}
+
+/* Breakpoint 1024px: footer các cột cùng hàng */
+@media (min-width: 1024px) {
+  .footer-inner {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .footer-col {
+    flex: 1 1 0;
+    width: auto;
+  }
+}

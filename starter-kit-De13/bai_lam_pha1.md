@@ -3,7 +3,7 @@
 - **Mã đề:** 13
 - **Họ tên:** Hoàng Văn Trái
 - **Lớp:** CNTT1
-- **Link repository:**
+- **Link repository:**https://github.com/hoangtrai/HN-K26-CNTT1_GDWeb_H01
 - **Hệ điều hành (Windows/macOS):**  Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
